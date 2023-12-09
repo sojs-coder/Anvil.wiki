@@ -38,6 +38,25 @@ const scene = new Scene(opts)
 - Composite (Object): Matter.js Composite object for managing physics bodies.
 - engine (Object): The Matter.js engine instance.
 
+# Methods
+- addLight(light): adds a `light` object to the scene
+- formatLights(): returns a 1D array containing all light information
+- diffuseLights(ambient, fog): diffuses the lights in the scene, with ambient light `ambient`. `fog` is used for non linearization of the light source. Play around with this number
+- setBoundaries(rightBound, bottomBound, activate): Set the scene's boundaries. Only active if `activate` is true (default)
+- disableBounds(): disables the scene's bounds
+- activateBounds(): activates the scene's bounds
+- addObject(object): adds `object` to the scene (object must be of type `GameObject`
+- clear(): clears the scene
+- draw(clear, ambient, fog): draws the scene. Only clears the previous frame if `clear` is true (defualt). If in options `start` is set to false, call `draw()` to start the rendering. `ambient` and `fog` are passed to `diffuseLights` if `lighting` is set to true in options
+- removeObject(object): removes specified object from the scene (object must be of type `GameObject`)
+- enableCollisionsBetween(object1, object2, onFunction, offFunction): enables collisions between two objects in the scene (`object1` and `object2`). `onFunction` fires once when the objects collide, `offFunction` fires once when the objects stop colliding
+- bindCamera(object): binds the scene's camera to `object`'s position (object must be a `GameObject`)
+- unbindCamera(): unbinds the camera from previously bound object
+- cameraTo(object): moves the camera to `object`'s position. To keep it there every frame, use `bindCamera`
+- moveCamera(vector): moves the camera according to `vector`
+- enableFPS(): enables FPS counter on top left of canvas
+- disableFPS(): disables FPS counter on top left of canvas
+
 # Example Usage
 ```js
 const sceneOptions = {
