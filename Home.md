@@ -8,8 +8,8 @@
 
 Class Defonitions:
 - [Scene Object](https://github.com/sojs-coder/Anvil/wiki/Scene-Object)
-- GameObject
+- [Game Object](https://github.com/sojs-coder/Anvil/wiki/GameObject-Class)
   - Sprite
-  - Polygon
+  - [Polygon Class](https://github.com/sojs-coder/Anvil/wiki/Polygon-Class)
 
 
