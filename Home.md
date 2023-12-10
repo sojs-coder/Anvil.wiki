@@ -9,7 +9,7 @@
 Class Defonitions:
 - [Scene Object](https://github.com/sojs-coder/Anvil/wiki/Scene-Object)
 - [Game Object](https://github.com/sojs-coder/Anvil/wiki/GameObject-Class)
-  - Sprite
+  - [Sprite](https://github.com/sojs-coder/Anvil/wiki/Sprite-Class)
   - [Polygon Class](https://github.com/sojs-coder/Anvil/wiki/Polygon-Class)
 
 
