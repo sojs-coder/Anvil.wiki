@@ -12,6 +12,8 @@ The Sprite class extends the functionality of the GameObject class to represent 
     - `coordinates` (Array, required): An array representing the initial coordinates of the sprite.
     - `width` (Number, required): The width of the sprite.
     - `height` (Number, required): The height of the sprite.
+    - `physicsEnabled` (Boolean, optional): Enables physics on that polygon (works best if polygon is convex). Defualt is false
+    - `physicsOptions`: passed to matter.js to configure how the object interacts. Set `mass`, `friction`, `frictionAir`, `frictionStatic`, `restitution` this way. Refer to matter.js documentation for full list
 
 # Example Usage
 ```js
