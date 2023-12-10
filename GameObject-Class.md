@@ -1,5 +1,5 @@
 # Attention Game Makers
-Unless you know what you are doing, this page is probably not for you. You most likely want `Polygon` or `Sprite`
+Unless you know what you are doing, this page is probably not for you. You most likely want [`Polygon`](https://github.com/sojs-coder/Anvil/wiki/Polygon-Class) or [`Sprite`](https://github.com/sojs-coder/Anvil/wiki/Sprite-Class)
 
 This page is for reference if you want to create your own `GameObject`
 
