@@ -6,18 +6,18 @@ The Light class represents a light source within a 2D scene. It allows for the m
 
 ### Parameters
  - `position` (Array, required): An array representing the initial position of the light source.
- - `diffuse` (Boolean, required): Indicates whether the light source has a diffuse effect on the scene.
+ - `diffuse` (Number, required): How much the light is diffused across a scene.
  - `strength` (Number, optional): The strength of the light source. Default is 0.8.
  - `color` (Array, optional): An array representing the RGB color of the light. Default is [255, 255, 255].
 
 # Example Usage
 ```js
 const lightPosition = [100, 100];
-const isDiffuse = true;
+const diffuse = 0.5;
 const lightStrength = 0.8;
 const lightColor = [255, 255, 255];
 
-const myLight = new Light(lightPosition, isDiffuse, lightStrength, lightColor);
+const myLight = new Light(lightPosition, diffuse, lightStrength, lightColor);
 ```
 
 To add the light to the scene, use `scene.addLight(myLight)`. (Ensure that `scene.lighting` is set to true)
@@ -25,7 +25,7 @@ To add the light to the scene, use `scene.addLight(myLight)`. (Ensure that `scen
 # Properties
 
  - `point` (Array): An array representing the current position of the light source.
- - `diffuse` (Boolean): Indicates whether the light source has a diffuse effect on the scene.
+ - `diffuse` (Boolean): How the light diffuses across a scene.
  - `strength` (Number): The strength of the light source.
  - `color` (Array): An array representing the RGB color of the light.
  - `pinnedTo` (Object): The object to which the light source is pinned, if any
