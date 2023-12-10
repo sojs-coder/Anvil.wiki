@@ -35,9 +35,10 @@ scene.addObject(myPolygon)
  - Inherited properties from GameObject:
     - `position` (Array): position of object (top-left most point of polygon... do not use to reference polygon... very unstable)
     - `rotation` (Number): Rotation in radians of object (only if physics enabled)
-    - `scale` (Number): scale of the object
     - `bounds` (Array): [rightBound, bottomBound]
     - `boundsActive` (Boolean): Are the bounds active on the object or no
+    - `physicsEnabled` (Boolean): Is the physics engine active on this object
+    - `body` (Matter.js Object Reference): Reference to the physics body (if physicsEnabled is true). Only gets applied when added to a scene
 
 # Methods
 
