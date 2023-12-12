@@ -29,3 +29,60 @@ To add the light to the scene, use `scene.addLight(myLight)`. (Ensure that `scen
  - `strength` (Number): The strength of the light source.
  - `color` (Array): An array representing the RGB color of the light.
  - `pinnedTo` (Object): The object to which the light source is pinned, if any
+
+# Methods
+
+### `pin(object)`
+
+Pins the light source to a specified object.
+
+ - `object` (Object): The object to which the light source is pinned.
+
+```js
+const myObject = /* some GameObject (Polygon/Sprite) */;
+myLight.pin(myObject);
+```
+
+### `brighten(factor)`
+
+Increases the brightness of the light source by a specified factor.
+
+ - `factor` (Number): The factor by which to increase the brightness.
+
+```js
+const brightnessFactor = 1.2;
+myLight.brighten(brightnessFactor);
+```
+
+### `dim(factor)`
+
+Decreases the brightness of the light source by a specified factor.
+
+ - `factor` (Number): The factor by which to decrease the brightness.
+
+```js
+const dimmingFactor = 0.8;
+myLight.dim(dimmingFactor);
+```
+
+### `move(vector)`
+
+Moves the light source by a specified vector.
+
+ - `vector` (Array): An array representing the movement vector. (x,y)
+
+```js
+const movementVector = [10, 0];
+myLight.move(movementVector);
+```
+
+### `moveToObject(object)`
+
+Moves the light source to the center of a specified object.
+
+ - `object` (Object): The GameObject to which the light source should move.
+
+```js
+const myObject = myPolygon;
+myLight.moveToObject(myObject);
+```
