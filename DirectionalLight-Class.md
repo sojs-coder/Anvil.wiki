@@ -21,7 +21,7 @@ Works in the same way as the `light` class.
 
 # Methods
 
-Inherits all methods from parent class `[light](https://github.com/sojs-coder/Anvil/wiki/Light-Class)` (pin, brighten, dim, move)
+Inherits all methods from parent class [`light`](https://github.com/sojs-coder/Anvil/wiki/Light-Class) (pin, brighten, dim, move)
 
 Additional methods: 
 
