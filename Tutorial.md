@@ -133,6 +133,8 @@ const keyUp = new Input("ArrowUp");
 // Attach an "on" function to handle the event
 keyUp.on = (event) => {
   console.log("Key press"); // logs once every 10 milliseconds (change by modifying "fireRate"
+  // Or, move an object
+  myGameObject.move([0,-5]);
 };
 
 // Activate the Input Monitor
