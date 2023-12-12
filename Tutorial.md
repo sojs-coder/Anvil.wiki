@@ -10,6 +10,7 @@ Anvil.js is a JavaScript library that simplifies the creation and management of 
 
 Before diving into the tutorial, make sure you include the Anvil.js library in your project. You can either download it from the official website or include it via a content delivery network (CDN) in your HTML file.
 
+
 ```html
 <!-- Include Anvil.js -->
 <script src="/anvil.min.js"></script>
@@ -178,5 +179,6 @@ myLight.brighten(1.2);
 myLight.dim(0.8);
 ```
 
+These methods allow you to pin the light to an object, move it, brighten, and dim its intensity.
 
 
