@@ -2,6 +2,8 @@
 
 The directional light class allows you to create directional lights (lights that face a certain direction in space)
 
+Limited functionality (rotations do not work well)
+
 ## Constructor
 
 ### Parameters
@@ -14,3 +16,33 @@ The directional light class allows you to create directional lights (lights that
  - `diffuse` (Number): How far the light diffuses
  - `strength` (Number): The strength of the light
  - `color` (Array): [r,b,b] 0-255 
+
+Works in the same way as the `light` class.
+
+# Methods
+
+Inherits all methods from parent class `[light](https://github.com/sojs-coder/Anvil/wiki/Light-Class)` (pin, brighten, dim, move)
+
+Additional methods: 
+
+### `pointTo(object, canvas)`
+
+Points the light to an object
+
+ - `object` (GameObject): The game object to point the light to
+ - `canvas` (HTMLCanvasElement): The canvas that the light is rendered on
+
+```js
+myDirectionalLight.pointTo(polygon);
+```
+
+### `pinAngleTo(object)`
+
+Pins the angle to an object
+
+ - `object` (GameObject): The game object to point the light to
+
+```js
+myDirectionalLight.pinAngleTo(polygon);
+```
+
