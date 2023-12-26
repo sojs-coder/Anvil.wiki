@@ -43,6 +43,7 @@ clickM.on = (object) =>{
 
 - instead of passing an `event` object, the `GameObject` that was clicked is passed.
 - Inside the function, to modify `GameObject`s in a way that allows them to return to their orignal state after the key is lifted, use `GameObject.state()`
+- When activating a mouse click monitor, pass the scene you want to activate it on as well (`clickM.activate(scene)`)
 
 For example:
 
